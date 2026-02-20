@@ -1,0 +1,21 @@
+{
+  "name": "prototypeit",
+  "version": "1.0.0",
+  "description": "CLI tool to scaffold, build, deploy, and DNS-configure client prototypes in one command",
+  "type": "module",
+  "bin": {
+    "prototypeit": "./bin/prototypeit.js"
+  },
+  "scripts": {
+    "start": "node bin/prototypeit.js"
+  },
+  "author": "Chris Therriault <chris@servicevision.net>",
+  "license": "MIT",
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "execa": "^9.5.2",
+    "inquirer": "^12.4.2",
+    "ora": "^8.1.1",
+    "picocolors": "^1.1.1"
+  }
+}
